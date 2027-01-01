@@ -2,7 +2,7 @@
   "id": "deki-ethernet",
   "displayName": "Ethernet",
   "description": "A wired network: the boot step that starts a board's Ethernet port, and its cable, address and speed for the game. The platform package supplies the driver",
-  "minEngine": "0.71.0",
+  "minEngine": "0.72.0",
   "buildDefine": "DEKI_PACKAGE_ETHERNET",
   "requires": [],
   "features": [
